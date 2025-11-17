@@ -394,3 +394,58 @@ main {
     bottom: 0;
 
 }
+
+footer {
+  background: #111;
+  color: #eee;
+  padding:40px 0;
+
+  .footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    .footer-col {
+      flex: 1 1 250px;
+
+      h3, h4 {
+        margin-bottom: 15px;
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #fff;
+      }
+
+      p {
+        margin-bottom: 8px;
+        color: #bbb;
+        line-height: 1.4;
+      }
+
+      a {
+        display: block;
+        margin-bottom: 8px;
+        color: #bbb;
+        text-decoration: none;
+        transition: 0.2s;
+
+        &:hover {
+          color: #fff;
+          padding-left: 5px;
+        }
+      }
+    }
+  }
+
+  .copy {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    color: #888;
+    letter-spacing: 0.5px;
+  }
+}
